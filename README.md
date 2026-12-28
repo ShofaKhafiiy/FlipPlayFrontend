@@ -1,4 +1,4 @@
-# FlipPlay Frontend (`demoModul1`)
+# FlipPlay Frontend 
 
 Frontend utama aplikasi **FlipPlay** — katalog hiburan digital bertema "rak buku digital" untuk Anime, Drama, Manga, dan Light Novel. Dibangun dengan **React + Vite + Three.js** dan terhubung ke backend Laravel JWT (`flipPlay-api`).
 
