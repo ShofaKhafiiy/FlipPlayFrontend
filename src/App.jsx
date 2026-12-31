@@ -3,9 +3,11 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import CreatorRoute from './components/CreatorRoute';
 import Footer from './components/Footer';
 import Navbar from './components/Navbar';
+import ProtectedRoute from './components/ProtectedRoute';
 import CreatorStudioPage from './pages/CreatorStudioPage';
 import HomePage from './pages/HomePage';
 import LoginPage from './pages/LoginPage';
+import ProposalsPage from './pages/ProposalsPage';
 import RegisterPage from './pages/RegisterPage';
 import VibeGridPage from './pages/VibeGridPage';
 import { initParallax } from './utils/parallax';
@@ -30,6 +32,14 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/vibe-grid" element={<VibeGridPage />} />
+          <Route
+            path="/proposals"
+            element={
+              <ProtectedRoute>
+                <ProposalsPage />
+              </ProtectedRoute>
+            }
+          />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
           <Route

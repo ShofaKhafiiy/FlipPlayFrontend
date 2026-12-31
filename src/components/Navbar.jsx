@@ -141,6 +141,14 @@ export default function Navbar() {
           >
             Vibe Grid
           </NavLink>
+          {isAuthenticated && (
+            <NavLink
+              className={({ isActive }) => `nav__link${isActive ? ' is-active' : ''}`}
+              to="/proposals"
+            >
+              Usulan Media
+            </NavLink>
+          )}
           {canAccessCreatorStudio && (
             <NavLink
               className={({ isActive }) =>
